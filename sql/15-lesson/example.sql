@@ -1,0 +1,2 @@
+EXPLAIN (ANALYZE, BUFFERS, FORMAT TEXT)
+SELECT * FROM tickets WHERE status = 'open' ORDER BY created_at DESC LIMIT 50;
